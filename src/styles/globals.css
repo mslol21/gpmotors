@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #050505;
+  --bg-card: #0B0B0B;
+  --bg-surface: #151515;
+  --border-subtle: #242424;
+  --silver-metallic: #C9C9C9;
+  --white-contrast: #F5F5F5;
+  --gp-red: #E50914;
+  --gp-red-hover: #ff1e27;
+  --gp-red-glow: rgba(229, 9, 20, 0.35);
+}
+
+body {
+  background-color: #050505;
+  color: #F5F5F5;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Metallic & Carbon Utilities */
+.glass-header {
+  background: rgba(5, 5, 5, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card {
+  background: linear-gradient(145deg, rgba(15, 15, 15, 0.95) 0%, rgba(8, 8, 8, 0.98) 100%);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(229, 9, 20, 0.5);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -10px rgba(229, 9, 20, 0.2), 0 0 20px rgba(229, 9, 20, 0.1);
+}
+
+.metallic-gradient {
+  background: linear-gradient(135deg, #FFFFFF 0%, #E2E2E2 40%, #A3A3A3 70%, #FFFFFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.metallic-shine {
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
+  background-size: 200% 100%;
+  animation: shine 3s infinite;
+}
+
+@keyframes shine {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.red-glow {
+  box-shadow: 0 0 25px var(--gp-red-glow);
+}
+
+.red-glow-text {
+  text-shadow: 0 0 16px var(--gp-red-glow);
+}
+
+.bg-radial-gradient {
+  background: radial-gradient(circle at 50% 10%, rgba(229, 9, 20, 0.18) 0%, rgba(5, 5, 5, 0) 75%);
+}
+
+.carbon-texture {
+  background-color: #080808;
+  background-image: radial-gradient(#1f1f1f 0.75px, transparent 0.75px), radial-gradient(#1f1f1f 0.75px, #080808 0.75px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+}
+
+.grid-pattern {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #242424;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E50914;
+}
