@@ -45,7 +45,7 @@ export default function BuyPage() {
               </div>
               <div>
                 <h3 className="text-xl font-bold text-white uppercase tracking-tight">Simulador de Financiamento</h3>
-                <p className="text-xs text-[#C9C9C9]">Estimativa de parcelas para planejamento pessoal</p>
+                <p className="text-xs text-[#C9C9C9]">Simulação fictícia — não constitui oferta de crédito nem condições de financiamento.</p>
               </div>
             </div>
 
@@ -122,7 +122,7 @@ export default function BuyPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
             <div className="glass-card rounded-2xl p-6 border border-white/10">
               <ShieldCheck className="w-8 h-8 text-[#E50914] mb-4" />
-              <h3 className="text-lg font-bold text-white uppercase mb-2">Procedência Inspecionada</h3>
+              <h3 className="text-lg font-bold text-white uppercase mb-2">Procedência ilustrativa</h3>
               <p className="text-xs text-[#C9C9C9] font-light leading-relaxed">
                 Todos os veículos passam por verificação de histórico e checagem de documentação antes de integrarem o catálogo.
               </p>
@@ -151,7 +151,7 @@ export default function BuyPage() {
               href="/veiculos"
               className="inline-flex items-center gap-3 px-8 py-4 rounded-xl bg-[#E50914] text-white font-black text-xs uppercase tracking-wider red-glow"
             >
-              <span>Explorar Veículos Disponíveis</span>
+              <span>Explorar exemplos de veículos</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>

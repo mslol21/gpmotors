@@ -13,8 +13,7 @@ export const FinalCTA: React.FC<FinalCTAProps> = ({ onOpenWhatsApp }) => {
     if (onOpenWhatsApp) {
       onOpenWhatsApp();
     } else {
-      const msg = encodeURIComponent("Olá, GP Motors! Gostaria de iniciar uma negociação.");
-      window.open(`https://wa.me/5511999999999?text=${msg}`, '_blank');
+      window.alert("Contato demonstrativo. Nenhuma mensagem foi enviada.");
     }
   };
 

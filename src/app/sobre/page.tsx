@@ -56,7 +56,7 @@ export default function AboutPage() {
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-white uppercase tracking-tight leading-tight">
             Nasce uma nova forma de <br />
             <span className="metallic-gradient">fazer negócio automotivo.</span>
-          </h1>
+          </h1><p className="text-sm mt-3 text-white">Modelo demonstrativo: dados comerciais, parcerias e condições não confirmados.</p>
 
           <p className="mt-6 text-base sm:text-lg text-[#C9C9C9] font-light leading-relaxed max-w-2xl mx-auto">
             A GP Motors foi criada com o objetivo de aproximar pessoas de boas oportunidades automotivas através de uma operação moderna, digital e orientada ao atendimento.

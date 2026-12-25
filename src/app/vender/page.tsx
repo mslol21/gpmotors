@@ -36,19 +36,7 @@ export default function SellPage() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Format message to send directly to WhatsApp or show confirmation state
-    const msg = encodeURIComponent(
-      `*AVALIAÇÃO DE VEÍCULO - GP MOTORS*\n` +
-      `Nome: ${formData.name}\n` +
-      `WhatsApp: ${formData.whatsapp}\n` +
-      `Veículo: ${formData.brand} ${formData.model} (${formData.year})\n` +
-      `KM: ${formData.mileage} km\n` +
-      `Cidade: ${formData.city}\n` +
-      `Observações: ${formData.notes || 'Nenhuma'}\n` +
-      `Fotos enviadas: ${simulatedPhotos.length} fotos anexadas.`
-    );
-
-    window.open(`https://wa.me/5511999999999?text=${msg}`, '_blank');
+    // Demonstration only — no outbound messages or persisted data.
     setFormSubmitted(true);
   };
 
@@ -72,7 +60,7 @@ export default function SellPage() {
             </h1>
 
             <p className="mt-4 text-sm sm:text-base text-[#C9C9C9] font-light leading-relaxed">
-              Quer vender seu veículo? Envie algumas informações e nossa equipe poderá analisar sua oportunidade.
+              Simule o fluxo de avaliação usando apenas dados e imagens fictícios. Nada será enviado ou armazenado no servidor.
             </p>
           </div>
 
@@ -84,9 +72,9 @@ export default function SellPage() {
                 <div className="w-16 h-16 rounded-full bg-[#E50914]/20 border border-[#E50914] text-[#E50914] flex items-center justify-center mx-auto red-glow">
                   <CheckCircle2 className="w-8 h-8" />
                 </div>
-                <h3 className="text-2xl font-bold text-white uppercase">Informações Enviadas!</h3>
+                <h3 className="text-2xl font-bold text-white uppercase">Simulação concluída!</h3>
                 <p className="text-sm text-[#C9C9C9] max-w-md mx-auto">
-                  Nossa equipe de avaliação analisará os dados do seu veículo e retornará via WhatsApp em breve.
+                  Nenhuma informação ou fotografia foi enviada.
                 </p>
                 <button
                   onClick={() => setFormSubmitted(false)}

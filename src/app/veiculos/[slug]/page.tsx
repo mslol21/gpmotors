@@ -35,7 +35,7 @@ export default function VehicleDetailPage() {
     return (
       <div className="min-h-screen bg-[#050505] flex flex-col items-center justify-center p-6 text-center">
         <h1 className="text-2xl font-bold text-white mb-2">Veículo não encontrado</h1>
-        <p className="text-xs text-[#C9C9C9] mb-6">O veículo solicitado não está mais disponível em nosso catálogo.</p>
+        <p className="text-xs text-[#C9C9C9] mb-6">O exemplo solicitado não existe no catálogo demonstrativo.</p>
         <Link href="/veiculos" className="px-6 py-3 rounded-xl bg-[#E50914] text-white font-bold text-xs uppercase red-glow">
           Voltar ao Catálogo
         </Link>
@@ -139,7 +139,7 @@ export default function VehicleDetailPage() {
                   Descrição do Veículo
                 </h3>
                 <p className="text-sm text-[#C9C9C9] font-light leading-relaxed whitespace-pre-line">
-                  {vehicle.description}
+                  {vehicle.description} (descrição ilustrativa, sem comprovação de estado, revisões ou histórico)
                 </p>
               </div>
 
@@ -163,7 +163,7 @@ export default function VehicleDetailPage() {
               <div className="glass-card rounded-3xl p-8 border border-white/10">
                 <h3 className="text-xl font-bold text-white uppercase tracking-tight mb-6 flex items-center gap-2">
                   <Car className="w-5 h-5 text-[#E50914]" />
-                  Informações Técnicas Detalhadas
+                  Dados técnicos ilustrativos
                 </h3>
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-6 text-xs">
                   <div className="p-4 rounded-2xl bg-[#151515] border border-white/5">
@@ -221,7 +221,7 @@ export default function VehicleDetailPage() {
                 <div className="py-4 border-y border-white/10">
                   <span className="text-[10px] text-white/50 uppercase tracking-widest block">Valor de Venda</span>
                   <span className="text-3xl font-black text-white metallic-gradient tracking-tight">
-                    {formatCurrency(vehicle.price)}
+                    {formatCurrency(vehicle.price)} (exemplo)
                   </span>
                 </div>
 

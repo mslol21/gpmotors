@@ -13,42 +13,42 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-2 space-y-4">
             <GPMotorsLogo size="xl" />
             <p className="text-sm text-[#C9C9C9]/80 leading-relaxed max-w-sm mt-3">
-              Loja automotiva digital de nova geração. Conectando você aos melhores veículos com atendimento inteligente, transparência total e logística integrada.
+              Modelo Konnexy de loja automotiva digital. Veículos, preços e condições são fictícios ou ilustrativos.
             </p>
             <div className="flex items-center gap-3 pt-2">
               <a
-                href="https://instagram.com"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/contato"
+
+
                 className="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-[#C9C9C9] hover:text-white hover:border-[#E50914] hover:bg-[#E50914]/10 transition-all"
                 aria-label="Instagram GP Motors"
               >
                 <Instagram className="w-5 h-5" />
               </a>
               <a
-                href="https://facebook.com"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/contato"
+
+
                 className="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-[#C9C9C9] hover:text-white hover:border-[#E50914] hover:bg-[#E50914]/10 transition-all"
                 aria-label="Facebook GP Motors"
               >
                 <Facebook className="w-5 h-5" />
               </a>
               <a
-                href="https://tiktok.com"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/contato"
+
+
                 className="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-xs font-black tracking-wider text-[#C9C9C9] hover:text-white hover:border-[#E50914] hover:bg-[#E50914]/10 transition-all"
                 aria-label="TikTok GP Motors"
               >
                 TK
               </a>
               <a
-                href="https://wa.me/5511999999999"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/contato"
+
+
                 className="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-[#C9C9C9] hover:text-white hover:border-[#E50914] hover:bg-[#E50914]/10 transition-all"
-                aria-label="WhatsApp GP Motors"
+                aria-label="Contato demonstrativo"
               >
                 <Phone className="w-5 h-5" />
               </a>
@@ -125,14 +125,14 @@ export const Footer: React.FC = () => {
                 <Phone className="w-4 h-4 text-[#E50914] shrink-0 mt-0.5" />
                 <div>
                   <span className="font-semibold text-white block">Telefone / WhatsApp:</span>
-                  <span className="text-white/60">+55 (11) 99999-9999</span>
+                  <span className="text-white/60">Telefone não configurado</span>
                 </div>
               </div>
               <div className="flex items-start gap-2">
                 <Mail className="w-4 h-4 text-[#E50914] shrink-0 mt-0.5" />
                 <div>
                   <span className="font-semibold text-white block">E-mail Oficial:</span>
-                  <span className="text-white/60">contato@gpmotors.com.br</span>
+                  <span className="text-white/60">E-mail não configurado</span>
                 </div>
               </div>
             </div>
@@ -142,7 +142,7 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Legal Copyright */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-white/50 gap-4">
-          <p>© {new Date().getFullYear()} GP Motors. Todos os direitos reservados. Operação digital em fase de expansão.</p>
+          <p>© {new Date().getFullYear()} GP Motors — modelo demonstrativo. Sem oferta comercial.</p>
           <div className="flex items-center gap-4">
             <Link href="/sobre" className="hover:text-white">Termos de Uso</Link>
             <span>•</span>

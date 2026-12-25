@@ -51,10 +51,7 @@ export const VehicleCard: React.FC<VehicleCardProps> = ({
     if (onInterestClick) {
       onInterestClick(vehicle);
     } else {
-      const msg = encodeURIComponent(
-        `Olá, GP Motors! Tenho interesse no veículo ${vehicle.brand} ${vehicle.model} ${vehicle.version} (${vehicle.year}). Gostaria de receber mais informações.`
-      );
-      window.open(`https://wa.me/5511999999999?text=${msg}`, '_blank');
+      window.alert("Contato demonstrativo. Nenhuma mensagem foi enviada.");
     }
   };
 
@@ -81,7 +78,7 @@ export const VehicleCard: React.FC<VehicleCardProps> = ({
 
         <span className="px-2.5 py-1 rounded-md bg-[#E50914]/20 backdrop-blur-md border border-[#E50914]/40 text-[10px] font-bold tracking-wider text-[#E50914] flex items-center gap-1">
           <ShieldCheck className="w-3 h-3" />
-          Laudo 100%
+          Exemplo de veículo
         </span>
       </div>
 
@@ -97,7 +94,7 @@ export const VehicleCard: React.FC<VehicleCardProps> = ({
           {vehicle.status === 'Disponível' && (
             <span className="w-1.5 h-1.5 rounded-full bg-white animate-ping" />
           )}
-          {vehicle.status}
+          ILUSTRATIVO
         </span>
       </div>
 
@@ -212,7 +209,7 @@ export const VehicleCard: React.FC<VehicleCardProps> = ({
             <div>
               <span className="text-[9px] text-white/50 uppercase tracking-widest block">À vista por</span>
               <span className="text-2xl font-black text-white metallic-gradient tracking-tight">
-                {formatCurrency(vehicle.price)}
+                {formatCurrency(vehicle.price)} (exemplo)
               </span>
             </div>
 

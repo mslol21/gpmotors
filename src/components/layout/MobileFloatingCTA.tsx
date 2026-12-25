@@ -12,8 +12,7 @@ export const MobileFloatingCTA: React.FC<MobileFloatingCTAProps> = ({ onOpenWhat
     if (onOpenWhatsApp) {
       onOpenWhatsApp();
     } else {
-      const msg = encodeURIComponent("Olá, GP Motors! Gostaria de atendimento via WhatsApp.");
-      window.open(`https://wa.me/5511999999999?text=${msg}`, '_blank');
+      window.alert("Contato demonstrativo. Nenhuma mensagem foi enviada.");
     }
   };
 
