@@ -23,7 +23,7 @@ export const LogisticsTransplay: React.FC = () => {
             </h2>
 
             <p className="text-base text-[#C9C9C9] font-light leading-relaxed max-w-2xl">
-              A GP Motors está estruturando sua operação para atender clientes em diferentes localidades, contando com parceiros estratégicos na logística automotiva.
+              Exemplo de seção de logística da loja. Não confirma parceria, rota, entrega ou cobertura comercial.
             </p>
 
             {/* Feature Points */}
@@ -66,7 +66,7 @@ export const LogisticsTransplay: React.FC = () => {
                 </h3>
 
                 <p className="text-xs text-[#C9C9C9] leading-relaxed max-w-xs mb-6">
-                  Conectando a GP Motors aos principais corredores automotivos através da parceria com a Transplay.
+                  Área de apresentação ilustrativa de parceiros; nenhuma parceria ou cobertura é confirmada.
                 </p>
 
                 <div className="w-full py-3 px-4 rounded-xl bg-black/60 border border-white/10 flex items-center justify-between text-xs text-[#C9C9C9]">

@@ -27,9 +27,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const finalContent = `Nome: ${name || 'Cliente'}\nTelefone: ${phone || 'Não informado'}\nMensagem: ${userMsg}`;
-    const encoded = encodeURIComponent(finalContent);
-    window.open(`https://wa.me/5511999999999?text=${encoded}`, '_blank');
+    window.alert("Simulação concluída. Nenhuma mensagem foi enviada.");
     onClose();
   };
 
@@ -51,8 +49,8 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
             <MessageSquare className="w-6 h-6 fill-white" />
           </div>
           <div>
-            <h3 className="text-xl font-bold text-white uppercase tracking-tight">Atendimento WhatsApp</h3>
-            <p className="text-xs text-[#C9C9C9]">Canal direto com a equipe GP Motors</p>
+            <h3 className="text-xl font-bold text-white uppercase tracking-tight">Contato demonstrativo</h3>
+            <p className="text-xs text-[#C9C9C9]">Use somente dados fictícios; nada será enviado.</p>
           </div>
         </div>
 
@@ -68,7 +66,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
               <span className="text-[10px] text-[#E50914] font-bold uppercase">{selectedVehicle.brand}</span>
               <h4 className="text-xs font-bold text-white">{selectedVehicle.model} {selectedVehicle.version}</h4>
               <span className="text-xs font-extrabold text-[#C9C9C9]">
-                R$ {selectedVehicle.price.toLocaleString('pt-BR')}
+                R$ {selectedVehicle.price.toLocaleString('pt-BR')} (exemplo)
               </span>
             </div>
           </div>
@@ -115,7 +113,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
             className="w-full py-3.5 rounded-xl bg-[#E50914] hover:bg-[#ff1e27] text-white font-extrabold text-xs uppercase tracking-wider flex items-center justify-center gap-2 red-glow transition-all active:scale-95 cursor-pointer"
           >
             <Send className="w-4 h-4" />
-            <span>Iniciar Conversa no WhatsApp</span>
+            <span>Simular atendimento</span>
           </button>
         </form>
 

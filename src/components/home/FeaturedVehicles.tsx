@@ -41,7 +41,7 @@ export const FeaturedVehicles: React.FC<FeaturedVehiclesProps> = ({ onInterestCl
               Veículos em <span className="metallic-gradient">destaque</span>
             </h2>
             <p className="text-sm text-[#C9C9C9] font-light mt-2 max-w-xl">
-              Navegue pelas melhores oportunidades automotivas com laudo aprovado e negociação 100% digital.
+              Explore exemplos de veículos do catálogo. Fotos, dados, preços e condições são ilustrativos, sem laudo ou oferta real.
             </p>
           </div>
 
@@ -89,7 +89,7 @@ export const FeaturedVehicles: React.FC<FeaturedVehiclesProps> = ({ onInterestCl
             <ShieldCheck className="w-6 h-6 text-[#E50914] shrink-0" />
             <div>
               <span className="text-xs font-bold text-white uppercase block">
-                Procedência & Laudo Pericial Garantidos
+                Dados meramente ilustrativos
               </span>
               <span className="text-xs text-[#C9C9C9]">
                 Todos os veículos passam por rigorosa inspeção técnica e verificação de histórico.

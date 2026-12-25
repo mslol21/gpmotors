@@ -13,7 +13,7 @@ export const Hero: React.FC = () => {
       <div className="absolute inset-0 z-0">
         <img
           src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?q=80&w=1920&auto=format&fit=crop"
-          alt="GP Motors High Performance Vehicle"
+          alt="Fotografia ilustrativa de automóvel"
           className="w-full h-full object-cover object-center scale-105 filter brightness-65 contrast-125"
         />
         {/* Layered Gradient Overlays */}
@@ -43,7 +43,7 @@ export const Hero: React.FC = () => {
         >
           <span className="w-2 h-2 rounded-full bg-[#E50914] animate-ping" />
           <span className="text-[11px] font-black tracking-[0.25em] text-white uppercase">
-            DIGITAL AUTOMOTIVE EXPERIENCE
+            MODELO DEMONSTRATIVO · AUTOS
           </span>
         </motion.div>
 
@@ -65,7 +65,7 @@ export const Hero: React.FC = () => {
           transition={{ duration: 0.7, delay: 0.3 }}
           className="mt-6 text-base sm:text-xl text-[#C9C9C9] max-w-2xl leading-relaxed font-light"
         >
-          A GP Motors conecta você às melhores oportunidades automotivas, com atendimento digital, negociação transparente e uma operação preparada para entregar onde você estiver.
+          Conheça um modelo de catálogo automotivo digital. Veículos, estoque, preços, condições comerciais e fluxos de atendimento são ilustrativos. Não há compra, reserva, venda ou entrega real.
         </motion.p>
 
         {/* CTA Buttons */}

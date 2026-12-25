@@ -36,8 +36,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenWhatsApp }) => {
     if (onOpenWhatsApp) {
       onOpenWhatsApp();
     } else {
-      const msg = encodeURIComponent("Olá, GP Motors! Gostaria de falar com a equipe de atendimento.");
-      window.open(`https://wa.me/5511999999999?text=${msg}`, '_blank');
+      window.alert("Contato demonstrativo. Nenhuma mensagem foi enviada.");
     }
   };
 
@@ -53,7 +52,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenWhatsApp }) => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
-            <GPMotorsLogo size="md" />
+            <div><GPMotorsLogo size="md" /><span className="block text-[10px] uppercase tracking-wider text-white font-bold">Modelo demonstrativo</span></div>
           </Link>
 
           {/* Desktop Navigation */}
